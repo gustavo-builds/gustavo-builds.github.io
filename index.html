@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gustavo Souza · Currículo</title>
+<meta name="description" content="Gustavo Souza, construtor de produtos com IA. Cofundador do Oravio, app de orçamentos para negócios de serviço.">
+<meta property="og:title" content="Gustavo Souza · Construtor de produtos com IA">
+<meta property="og:description" content="Currículo e case do Oravio, app de orçamentos feito com IA.">
+<meta property="og:image" content="https://pomboatomico.github.io/img/foto.jpg">
+<meta property="og:type" content="profile">
+<link rel="icon" href="img/foto.jpg">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma folha de currículo (duas colunas no computador, uma no celular) e, abaixo, o case do Oravio com três telas. */
+:root {
+  --papel: #eef2f0;
+  --folha: #ffffff;
+  --tinta: #14201b;
+  --tinta-2: #4d5d56;
+  --linha: #dbe3df;
+  --verde: #0c7d58;
+  --verde-fundo: #e2f2eb;
+  --sombra: 0 1px 2px rgba(20, 32, 27, .06), 0 12px 32px -12px rgba(20, 32, 27, .18);
+  --f-titulo: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-texto: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --f-rotulo: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --papel: #0c1210; --folha: #141c19; --tinta: #e7eeeb; --tinta-2: #9fb1a9;
+    --linha: #26332e; --verde: #45d29f; --verde-fundo: #163029;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 12px 32px -12px rgba(0,0,0,.6);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --papel: #0c1210; --folha: #141c19; --tinta: #e7eeeb; --tinta-2: #9fb1a9;
+  --linha: #26332e; --verde: #45d29f; --verde-fundo: #163029;
+  --sombra: 0 1px 2px rgba(0,0,0,.4), 0 12px 32px -12px rgba(0,0,0,.6);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--papel); color: var(--tinta);
+  font-family: var(--f-texto); font-size: 1rem; line-height: 1.55;
+  padding-inline: 16px; padding-block: 24px 64px;
+  -webkit-font-smoothing: antialiased;
+}
+.pagina { max-width: 940px; margin-inline: auto; display: grid; gap: 40px; }
+
+h1, h2, h3 { font-family: var(--f-titulo); text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+p { margin: 0; }
+a { color: var(--verde); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline-offset: 3px; border-radius: 4px; }
+
+.rotulo {
+  font-family: var(--f-rotulo); font-size: .72rem; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-2);
+}
+
+/* Navegação */
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.nav nav { display: flex; gap: 6px; }
+.nav nav a {
+  font-size: .9rem; font-weight: 500; text-decoration: none; color: var(--tinta-2);
+  padding: 6px 12px; border-radius: 999px;
+}
+.nav nav a:hover { color: var(--tinta); background: var(--folha); }
+
+/* Folha */
+.folha {
+  background: var(--folha); border-radius: 20px; box-shadow: var(--sombra);
+  padding: clamp(24px, 5vw, 48px);
+  display: grid; gap: 32px;
+}
+.cabecalho { display: grid; gap: 14px; padding-bottom: 28px; border-bottom: 1px solid var(--linha); }
+.identidade { display: flex; align-items: center; gap: 16px 24px; flex-wrap: wrap; }
+.nome { display: grid; gap: 6px; min-width: 0; }
+.foto {
+  width: 112px; height: 112px; flex: none; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--folha); box-shadow: 0 0 0 1px var(--linha), var(--sombra);
+}
+@media (max-width: 480px) { .foto { width: 88px; height: 88px; } }
+.cabecalho h1 { font-size: clamp(2.1rem, 6vw, 3rem); line-height: 1.05; }
+.cargo { font-family: var(--f-titulo); font-size: clamp(1.15rem, 3vw, 1.4rem); font-weight: 600; color: var(--verde); }
+.contatos { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .92rem; color: var(--tinta-2); }
+.contatos span { user-select: all; }
+
+.colunas { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 40px; }
+.principal, .lateral { display: grid; gap: 32px; align-content: start; min-width: 0; }
+.bloco { display: grid; gap: 14px; }
+.perfil p { font-size: 1.04rem; max-width: 62ch; }
+
+.emprego { display: grid; gap: 10px; }
+.emprego + .emprego { padding-top: 22px; border-top: 1px solid var(--linha); }
+.emprego-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; }
+.emprego h3 { font-size: 1.15rem; }
+.emprego .papel { font-weight: 500; color: var(--tinta-2); }
+.periodo { font-family: var(--f-rotulo); font-size: .78rem; color: var(--tinta-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.selo {
+  display: inline-flex; align-items: center; gap: 6px; justify-self: start;
+  font-size: .78rem; font-weight: 600; color: var(--verde); background: var(--verde-fundo);
+  padding: 3px 10px; border-radius: 999px;
+}
+.selo::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.emprego ul { margin: 0; padding-left: 1.1em; display: grid; gap: 7px; }
+.emprego li { max-width: 64ch; }
+.emprego li::marker { color: var(--verde); }
+
+.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; font-size: .95rem; }
+.lista small { display: block; color: var(--tinta-2); font-size: .84rem; line-height: 1.4; }
+
+.passos { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: passo; }
+.passos li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; counter-increment: passo; font-size: .93rem; }
+.passos li::before {
+  content: counter(passo); font-family: var(--f-rotulo); font-size: .8rem; color: var(--verde);
+  width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid var(--linha); border-radius: 50%;
+}
+.passos strong { display: block; }
+.passos span { color: var(--tinta-2); }
+
+/* Case */
+.case { display: grid; gap: 28px; }
+.case-topo { display: grid; gap: 12px; max-width: 680px; }
+.case-topo h2 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.1; }
+.case-topo p { font-size: 1.06rem; color: var(--tinta-2); }
+
+.telas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.telas figure { margin: 0; display: grid; gap: 12px; min-width: 0; }
+.moldura {
+  border-radius: 18px; overflow: hidden; border: 1px solid var(--linha);
+  background: var(--folha); box-shadow: var(--sombra);
+}
+.moldura img { display: block; width: 100%; height: auto; }
+.telas figcaption { font-size: .9rem; color: var(--tinta-2); }
+.telas figcaption strong { color: var(--tinta); display: block; font-weight: 600; }
+.ficticio { font-size: .82rem; color: var(--tinta-2); }
+
+.decisoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.decisao {
+  background: var(--folha); border: 1px solid var(--linha); border-radius: 16px;
+  padding: 20px; display: grid; gap: 6px; align-content: start;
+}
+.decisao h3 { font-size: 1.05rem; }
+.decisao p { font-size: .93rem; color: var(--tinta-2); }
+
+.links { display: flex; flex-wrap: wrap; gap: 12px; }
+.links a {
+  display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600;
+  background: var(--folha); border: 1px solid var(--linha); border-radius: 999px; padding: 10px 18px;
+}
+.links a:hover { border-color: var(--verde); }
+.links small { font-weight: 400; color: var(--tinta-2); }
+
+@media (max-width: 760px) {
+  .colunas { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .telas, .decisoes { grid-template-columns: minmax(0, 1fr); }
+  .telas figure { max-width: 300px; justify-self: center; width: 100%; }
+}
+.so-impressao { display: none; }
+@media print {
+  @page { size: A4; margin: 12mm 13mm; }
+  html { font-size: 11.2px; }
+  body { background: #fff; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .pagina { max-width: none; }
+  .nav, .case { display: none; }
+  .folha { box-shadow: none; padding: 0; border-radius: 0; gap: 20px; }
+  .cabecalho { padding-bottom: 18px; gap: 10px; }
+  .foto { width: 84px; height: 84px; }
+  .colunas { grid-template-columns: minmax(0, 1fr) 190px; gap: 28px; }
+  .principal, .lateral { gap: 20px; }
+  .bloco { gap: 10px; }
+  .emprego + .emprego { padding-top: 14px; }
+  .so-impressao { display: block; padding-top: 14px; border-top: 1px solid var(--linha); font-size: .95rem; color: var(--tinta-2); }
+}
+</style>
+</head>
+<body>
+
+<div class="pagina">
+  <header class="nav">
+    <span class="rotulo">Currículo · outubro de 2026</span>
+    <nav aria-label="Seções">
+      <a href="#curriculo">Currículo</a>
+      <a href="#oravio">Case Oravio</a>
+    </nav>
+  </header>
+
+  <main class="folha" id="curriculo">
+    <div class="cabecalho">
+      <div class="identidade">
+        <img class="foto" src="img/foto.jpg" width="560" height="560" alt="Foto de Gustavo Souza">
+        <div class="nome">
+          <h1>Gustavo Souza</h1>
+          <p class="cargo">Construtor de produtos com IA</p>
+        </div>
+      </div>
+      <div class="contatos">
+        <span>Açailândia – MA · disponível para trabalho remoto</span>
+        <span>gustavomkb@gmail.com</span>
+        <a href="https://oravio.com.br" target="_blank" rel="noopener">oravio.com.br</a>
+      </div>
+    </div>
+
+    <div class="colunas">
+      <div class="principal">
+        <section class="bloco perfil">
+          <h2 class="rotulo">Perfil</h2>
+          <p>Venho de vendas e atendimento e hoje construo produtos digitais usando IA como ferramenta principal. Não programo: defino o que precisa existir, desenho como a pessoa vai usar, oriento a IA na construção e testo cada entrega no uso real até ficar certo. Foi assim que cofundei o Oravio, um app de orçamentos que já está no ar. Estudo UX/UI todos os dias, aplicando no próprio produto.</p>
+        </section>
+
+        <section class="bloco">
+          <h2 class="rotulo">Experiência</h2>
+
+          <article class="emprego">
+            <div class="emprego-topo">
+              <h3>Oravio <span class="papel">· Cofundador, produto e UX</span></h3>
+              <span class="periodo">ago/2026 – atual</span>
+            </div>
+            <span class="selo">No ar · em testes, preparando o beta</span>
+            <p>App de orçamentos para negócios de serviço. A pessoa fala, escreve ou fotografa o que precisa, a IA monta o orçamento e o cliente recebe um link ou PDF pronto para pagar.</p>
+            <ul>
+              <li>Defini o produto e as prioridades: o que entra, o que fica para depois e por quê.</li>
+              <li>Desenhei os fluxos e as telas, em tema claro e escuro, pensados para uso no celular com uma mão.</li>
+              <li>Orientei a IA na construção de login com várias empresas e dados separados, uso sem internet, PDF com a marca do negócio, cobrança por PIX e cartão, link público com aviso de “visto” e “aceito” e painel de administração.</li>
+              <li>Testei cada entrega no celular e conduzi revisões de desempenho e de segurança, incluindo tentativas de burlar o próprio sistema.</li>
+              <li>Montei o lançamento: landing page, vídeos de divulgação, planos e preços, e um beta com liberação aos poucos.</li>
+              <li>Trabalho em dupla, com cada decisão documentada. Mais de 800 entregas registradas no Git em dois meses.</li>
+            </ul>
+          </article>
+
+          <article class="emprego">
+            <div class="emprego-topo">
+              <h3>Recepção hospitalar</h3>
+              <span class="periodo">atual</span>
+            </div>
+            <p>Atendimento ao público, cadastro de pacientes e uso do sistema do hospital, em Açailândia – MA.</p>
+          </article>
+
+          <article class="emprego">
+            <div class="emprego-topo">
+              <h3>Vendas e operações</h3>
+              <span class="periodo">experiência anterior</span>
+            </div>
+            <p>Lojas Americanas · Polyélle Calçados · GG Atacadão · ProAgro</p>
+            <p>Atendimento ao cliente, vendas e controle de estoque.</p>
+          </article>
+        </section>
+      </div>
+
+      <aside class="lateral">
+        <section class="bloco">
+          <h2 class="rotulo">O que eu faço</h2>
+          <ul class="lista">
+            <li>Definir produto e prioridades</li>
+            <li>Desenhar fluxos e telas (UX/UI)</li>
+            <li>Orientar a IA na construção</li>
+            <li>Testar e encontrar falhas</li>
+            <li>Documentar decisões</li>
+            <li>Atender e explicar para o cliente</li>
+          </ul>
+        </section>
+
+        <section class="bloco">
+          <h2 class="rotulo">Ferramentas que uso</h2>
+          <ul class="lista">
+            <li>Claude Code <small>construção do produto inteiro</small></li>
+            <li>Figma <small>telas e protótipos</small></li>
+            <li>Supabase <small>painel e consultas SQL, com apoio da IA</small></li>
+            <li>GitHub e Vercel <small>versões e publicação</small></li>
+            <li>Stripe e PIX <small>cobrança</small></li>
+          </ul>
+        </section>
+
+        <section class="bloco">
+          <h2 class="rotulo">Como eu trabalho</h2>
+          <ol class="passos">
+            <li><div><strong>Produto primeiro</strong><span>O que fazer, por que fazer e como a pessoa vai usar.</span></div></li>
+            <li><div><strong>IA na execução</strong><span>Oriento, reviso o resultado e peço o porquê de cada escolha.</span></div></li>
+            <li><div><strong>Teste no uso real</strong><span>Só vale depois de funcionar no celular.</span></div></li>
+          </ol>
+        </section>
+
+        <section class="bloco">
+          <h2 class="rotulo">Formação</h2>
+          <ul class="lista">
+            <li>Ensino Médio completo</li>
+            <li>Autodidata <small>produto, UX/UI e uso de IA, aprendendo na prática com o Oravio</small></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+    <p class="so-impressao">Case completo do Oravio, com telas e decisões de produto: <a href="https://pomboatomico.github.io/#oravio">pomboatomico.github.io</a></p>
+  </main>
+
+  <section class="case" id="oravio">
+    <div class="case-topo">
+      <span class="rotulo">Case</span>
+      <h2>Oravio: do áudio ao orçamento pronto para pagar</h2>
+      <p>Quem tem oficina, assistência ou loja de serviço perde tempo montando orçamento à mão, e o cliente esfria antes de responder. No Oravio, a pessoa descreve o serviço em voz, texto ou foto, confere o que a IA montou e manda um link ou PDF com o PIX já preenchido.</p>
+    </div>
+
+    <div class="telas">
+      <figure>
+        <div class="moldura"><img src="img/tela-inicio.jpg" width="600" height="1194" alt="Tela inicial do Oravio no tema escuro, com clientes para cobrar, resumo do dia e últimos orçamentos" loading="lazy"></div>
+        <figcaption><strong>Início</strong>Quem cobrar hoje, o que está em aberto e o que o cliente já viu.</figcaption>
+      </figure>
+      <figure>
+        <div class="moldura"><img src="img/tela-conferir-claro.webp" width="640" height="1387" alt="Tela de conferência do orçamento no tema claro, com cliente, itens, quantidades e total" loading="lazy"></div>
+        <figcaption><strong>Conferência</strong>A IA monta, a pessoa confere. O preço vem do catálogo do negócio.</figcaption>
+      </figure>
+      <figure>
+        <div class="moldura"><img src="img/folha-pdf.webp" width="640" height="906" alt="PDF do orçamento com a marca da oficina, itens, total e QR Code do PIX" loading="lazy"></div>
+        <figcaption><strong>PDF para o cliente</strong>Com a marca do negócio e o QR Code do PIX já com o valor.</figcaption>
+      </figure>
+    </div>
+    <p class="ficticio">Telas com dados fictícios.</p>
+
+    <div class="bloco">
+      <h2 class="rotulo">Decisões que tomei</h2>
+      <div class="decisoes">
+        <div class="decisao">
+          <h3>O preço nunca vem da IA</h3>
+          <p>A IA entende o pedido, mas o valor sai do catálogo do negócio. Um preço inventado faz o dono perder dinheiro ou a confiança do cliente.</p>
+        </div>
+        <div class="decisao">
+          <h3>Funciona sem internet</h3>
+          <p>Quem orça está na rua, na garagem ou no balcão, onde o sinal cai. O orçamento é salvo no celular e sincroniza quando a conexão volta.</p>
+        </div>
+        <div class="decisao">
+          <h3>Beta liberado aos poucos</h3>
+          <p>Começar com 5 empresas, depois 10, depois 15. O serviço de IA tem limite de uso por minuto, e crescer com controle evita falhar com quem chegou primeiro.</p>
+        </div>
+        <div class="decisao">
+          <h3>Dizer não também é decidir</h3>
+          <p>Transcrição ao vivo e cadastro por voz foram testados e ficaram de fora, porque custavam mais do que resolviam.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="https://oravio.com.br" target="_blank" rel="noopener">oravio.com.br <small>site</small></a>
+      <a href="https://app.oravio.com.br" target="_blank" rel="noopener">app.oravio.com.br <small>app, acesso por convite</small></a>
+    </div>
+  </section>
+</div>
+
+</body>
+</html>
