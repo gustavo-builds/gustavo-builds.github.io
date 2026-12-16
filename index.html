@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gustavo Souza · Currículo</title>
-<meta name="description" content="Gustavo Souza, construtor de produtos com IA. Cofundador do Oravio: orçamento, ordem de serviço e caderno do fiado para negócios de serviço.">
-<meta property="og:title" content="Gustavo Souza · Construtor de produtos com IA">
+<meta name="description" content="Gustavo Souza, Product Builder: produto, UX/UI e QA. Cofundador do Oravio, app de orçamento, ordem de serviço e cobrança construído com IA (Claude Code), Supabase e Vercel.">
+<link rel="canonical" href="https://gustavo-builds.github.io/">
+<meta property="og:url" content="https://gustavo-builds.github.io/">
+<meta property="og:title" content="Gustavo Souza · Product Builder: produto, UX/UI e QA">
 <meta property="og:description" content="Currículo e case do Oravio: do áudio ao orçamento, à ordem de serviço e à cobrança.">
 <meta property="og:image" content="https://gustavo-builds.github.io/img/foto.jpg">
 <meta property="og:type" content="profile">
@@ -228,9 +230,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
 @media print {
   @page { size: A4; margin: 8mm 11mm; }
   .contatos a, .contatos span { padding: 3px 10px; }
-  html { font-size: 9.8px; }
+  html { font-size: 9.4px; }
   .perfil p + p { display: none; }
-  .chamada { max-width: none; }
+  .chamada { display: none; } /* repete o Perfil; na folha impressa, o espaço vai para a experiência */
   .so-tela { display: none; }
   .emprego li { break-inside: avoid; }
   :root { --papel: #fff; --folha: #fff; --tinta: #14201b; --tinta-2: #4d5d56; --linha: #dbe3df; --verde: #0c7d58; --verde-fundo: #e2f2eb; }
@@ -240,15 +242,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
   .folha { box-shadow: none; border-radius: 0; }
   .cabecalho { border-radius: 12px; padding: 18px 22px; gap: 12px; }
   .foto { width: 78px; height: 78px; }
-  .numero { padding: 10px 14px; }
-  .corpo { padding: 16px 0 0; gap: 16px; }
+  .numero { padding: 8px 14px; }
+  .corpo { padding: 14px 0 0; gap: 8px; }
   .colunas { grid-template-columns: minmax(0, 1fr) 200px; gap: 24px; }
   .principal, .lateral { gap: 16px; }
   .bloco { gap: 8px; }
   .emprego { gap: 8px; }
   .emprego + .emprego { padding-top: 10px; }
   .emprego ul { gap: 3px; }
-  .so-impressao { display: block; padding-top: 10px; border-top: 1px solid var(--linha); font-size: .95rem; color: var(--tinta-2); }
+  .so-impressao { display: block; padding-top: 6px; border-top: 1px solid var(--linha); font-size: .95rem; color: var(--tinta-2); }
 }
 </style>
 </head>
@@ -270,7 +272,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
         <img class="foto" src="img/foto.jpg" width="560" height="560" alt="Foto de Gustavo Souza">
         <div class="nome">
           <h1>Gustavo Souza</h1>
-          <p class="cargo">Construtor de produtos com IA · Produto, UX e qualidade</p>
+          <p class="cargo">Product Builder · Produto, UX/UI e QA</p>
           <p class="chamada">Cofundei e construí o Oravio, um app de orçamento, ordem de serviço e cobrança que está no ar com cadastro aberto. Levo uma ideia até o produto publicado: decido o que fazer, desenho, oriento a IA na construção e testo até funcionar no celular de quem usa.</p>
         </div>
       </div>
@@ -305,7 +307,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
         <div class="principal">
           <section class="bloco perfil">
             <h2 class="rotulo">Perfil</h2>
-            <p>Venho de vendas e atendimento, onde aprendi a ouvir o cliente e a explicar com simplicidade. Hoje construo produtos digitais usando IA como ferramenta principal. Não escrevo código à mão: escrevo o plano, defino as regras, reviso o que a IA entrega, peço o porquê de cada escolha e só dou por pronto depois de testar no uso real.</p>
+            <p>Construo e valido produtos digitais completos, da descoberta à publicação. Trabalho com fluxos assistidos por IA (Claude Code): traduzo regras de negócio e protótipos de UX/UI em sistemas funcionais com Supabase, Vercel e integrações de pagamento (Stripe e PIX). Escrevo o plano, defino a arquitetura e as regras, reviso cada entrega e só dou por pronto depois de testar no uso real.</p>
             <p>Em menos de quatro meses isso virou um produto completo, com cobrança, app na Google Play, revisões de segurança e testes automáticos. Estudo produto e UX/UI todos os dias e aplico no próprio Oravio.</p>
           </section>
 
@@ -323,12 +325,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
               <div class="frente">
                 <h4>Produto</h4>
                 <ul>
-                  <li>Defini o produto e a ordem das entregas. Cada recurso nasce num plano com etapas, riscos e critério de pronto.</li>
+                  <li>Conduzi o product discovery e a gestão de backlog: cada recurso nasce num plano com etapas, riscos e critério de pronto, do MVP às entregas medidas pelo uso.</li>
                   <li>Criei a ordem de serviço com etapas na bancada, fotos, link de acompanhamento e assinatura na retirada.</li>
                   <li>Criei o caderno do fiado: quanto cada cliente deve, extrato em PDF, lembrete pelo WhatsApp, fatura do mês e recibo.</li>
                   <li>Criei os lembretes: a pessoa escreve “me lembra”, e o celular avisa na hora marcada.</li>
                   <li>Criei a retrospectiva do negócio: o resumo dos primeiros 30 dias e do ano, com imagem pronta para stories.</li>
-                  <li>Adaptei o app ao computador e ao tablet: listas em colunas, busca fixa no topo e a ficha do cliente com o caderno ao lado.</li>
+                  <li>Desenhei o app mobile-first, com design system próprio (cores, tipografia, tema claro e escuro), e o adaptei ao computador e ao tablet.</li>
                   <li>Montei planos e preços, com teste grátis, plano grátis sem IA e uma calculadora de preço com custos e lucro.</li>
                 </ul>
               </div>
@@ -336,7 +338,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
               <div class="frente">
                 <h4>Construção com IA</h4>
                 <ul>
-                  <li>Orientei a construção com Claude Code: login com várias empresas e dados separados, uso sem internet com sincronização, PDF com a marca do negócio, PIX e cartão.</li>
+                  <li>Orientei a construção com Claude Code: login com várias empresas e dados isolados por RLS (Row Level Security), uso sem internet com sincronização, PDF com a marca do negócio, PIX e cartão.</li>
                   <li>Publiquei o app Android na Google Play, hoje em teste fechado, além da versão para instalar no iPhone.</li>
                   <li>Ajustei o que a IA lê, como fala do cliente e como foto do caderno de preços, medindo os acertos com frases reais.</li>
                 </ul>
@@ -345,8 +347,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
               <div class="frente">
                 <h4>Qualidade e segurança</h4>
                 <ul>
-                  <li>Conduzi revisões de segurança tentando burlar o próprio sistema, além de forças-tarefa de usabilidade (toque duplo, alvos de toque, uso com uma mão).</li>
-                  <li>Criei rotinas de teste: percursos automáticos de tela, filmagem de animações quadro a quadro e medição de desempenho em aparelho antigo.</li>
+                  <li>Conduzi o QA e revisões de segurança de dados tentando burlar o próprio sistema, além de revisões de usabilidade (toque duplo, alvos de toque, uso com uma mão).</li>
+                  <li>Criei testes E2E (ponta a ponta) com percursos automáticos de tela, filmagem de animações quadro a quadro e medição de desempenho em aparelho antigo.</li>
                   <li>Mantenho documentação e manual do usuário para a equipe, com cada decisão e o seu porquê registrados.</li>
                 </ul>
               </div>
@@ -357,7 +359,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
                 <h3>Recepção hospitalar</h3>
                 <span class="periodo">atual</span>
               </div>
-              <p>Atendimento ao público, cadastro de pacientes e uso do sistema do hospital, em Açailândia – MA.</p>
+              <p>Atendimento ao público e cadastro de pacientes em sistema legado de saúde, sob fluxo intenso, em Açailândia – MA. Vi na prática como uma tela mal pensada atrasa a fila, e é isso que evito no que construo.</p>
             </article>
 
             <article class="emprego">
@@ -365,7 +367,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
                 <h3>Vendas e operações</h3>
                 <span class="periodo">experiência anterior</span>
               </div>
-              <p>Lojas Americanas · Polyélle Calçados · GG Atacadão · ProAgro. Atendimento ao cliente, vendas e controle de estoque.</p>
+              <p>Lojas Americanas · Polyélle Calçados · GG Atacadão · ProAgro. Atendimento, vendas e estoque. No contato com pequenos comerciantes, conheci as dores de orçar, controlar o fiado e cobrar, que deram origem ao Oravio.</p>
             </article>
           </section>
         </div>
@@ -375,15 +377,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
             <h2 class="rotulo">Competências</h2>
             <div class="grupo">
               <h3>Produto</h3>
-              <div class="etiquetas"><span>Prioridades e escopo</span><span>Planos por etapa</span><span>Preço e planos</span><span>Decidir o que não fazer</span></div>
+              <div class="etiquetas"><span>Product Discovery</span><span>MVP e priorização</span><span>Gestão de backlog</span><span>Métricas de uso</span><span>Preço e planos</span></div>
             </div>
             <div class="grupo">
               <h3>UX/UI</h3>
-              <div class="etiquetas"><span>Fluxos para celular</span><span>Uso com uma mão</span><span>Tema claro e escuro</span><span>Texto de interface</span></div>
+              <div class="etiquetas"><span>Design mobile-first</span><span>Prototipação interativa</span><span>Arquitetura da informação</span><span>Design system</span><span>Uso com uma mão</span></div>
             </div>
             <div class="grupo">
-              <h3>Qualidade</h3>
-              <div class="etiquetas"><span>Teste no uso real</span><span>Testes automáticos</span><span>Revisão de segurança</span><span>Medir antes de concluir</span></div>
+              <h3>Qualidade e dados</h3>
+              <div class="etiquetas"><span>QA (Quality Assurance)</span><span>Testes E2E (ponta a ponta)</span><span>Revisão de usabilidade</span><span>Segurança de dados e RLS</span></div>
             </div>
             <div class="grupo">
               <h3>IA</h3>
